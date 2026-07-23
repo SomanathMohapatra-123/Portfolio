@@ -1,0 +1,73 @@
+<section id="education" class="education-section">
+
+  <div class="container">
+
+    <div class="section-title text-center">
+
+      <!-- <div class="decorator justify-content-center d-flex"><span class="key">@Component</span>(&#123; selector: <span class="val">'app-education'</span> &#125;)</div> -->
+
+      <h5>Qualification</h5>
+
+      <h2>Education &amp; Achievements</h2>
+
+    </div>
+
+    <div class="row mt-5">
+
+      <!-- Education -->
+
+      <div class="col-lg-6">
+
+        <div class="edu-card">
+
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 9 12 4l10 5-10 5-10-5Z"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg>
+            Education
+          </h3>
+
+          <div *ngFor="let item of education">
+
+            <h4>{{item.degree}}</h4>
+
+            <p>{{item.stream}}</p>
+
+            <span>{{item.year}}</span>
+
+            <p>{{item.percentage}}</p>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Achievements -->
+
+      <div class="col-lg-6">
+
+        <div class="edu-card">
+
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2 9 8H4l4 4-1.5 6L12 15l5.5 3L16 12l4-4h-5l-3-6Z"/></svg>
+            Achievements
+          </h3>
+
+          <div *ngFor="let item of achievements">
+
+            <h4>{{item.title}}</h4>
+
+            <p>{{item.company}}</p>
+
+            <hr>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

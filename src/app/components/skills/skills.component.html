@@ -1,0 +1,41 @@
+<section id="skills" class="skills-section">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <!-- <div class="decorator justify-content-center d-flex">
+                <span class="key">@Component</span>(&#123; selector: <span class="val">'app-skills'</span> &#125;)
+            </div> -->
+
+            <h5>What I Know</h5>
+
+            <h2>My Skills</h2>
+
+        </div>
+
+        <div class="row">
+
+            <div
+                class="col-lg-3 col-md-4 col-sm-6 mb-4"
+                *ngFor="let skill of skills">
+
+                <div class="skill-card">
+
+                    <div class="icon" [innerHTML]="skill.icon"></div>
+
+                    <h4>
+
+                        {{skill.name}}
+
+                    </h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>

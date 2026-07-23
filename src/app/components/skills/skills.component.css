@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+.skills-section{
+    background:#0f1115;
+    padding:100px 0;
+    color:#e7e9ee;
+    border-top:1px solid #2a2f3a;
+}
+
+.decorator{
+    font-family:'JetBrains Mono', monospace;
+    font-size:13px;
+    color:#1e88e5;
+    margin-bottom:14px;
+}
+.decorator .key{ color:#9aa3b2; }
+.decorator .val{ color:#dd0031; }
+
+.skills-section h5{
+    font-family:'JetBrains Mono', monospace;
+    color:#1e88e5;
+    font-size:15px;
+    font-weight:400;
+}
+
+.skills-section h2{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:36px;
+    font-weight:700;
+    margin-top:8px;
+}
+
+.skill-card{
+    background:#171a21;
+    border:1px solid #2a2f3a;
+    border-radius:8px;
+    padding:28px 16px;
+    text-align:center;
+    transition:.25s;
+    cursor:pointer;
+    height:100%;
+}
+
+.skill-card:hover{
+    transform:translateY(-6px);
+    border-color:#1e88e5;
+}
+
+.icon{
+    margin-bottom:16px;
+    display:flex;
+    justify-content:center;
+}
+
+.icon svg{
+    width:32px;
+    height:32px;
+    stroke:#1e88e5;
+}
+
+.skill-card h4{
+    font-family:'JetBrains Mono', monospace;
+    font-size:14px;
+    font-weight:500;
+    margin:0;
+    color:#e7e9ee;
+}
+.icon{
+    margin-bottom:14px;
+    display:flex;
+    justify-content:center;
+}

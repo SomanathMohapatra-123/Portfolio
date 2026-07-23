@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+.experience-section{
+    background:#0f1115;
+    color:#e7e9ee;
+    padding:100px 0;
+    font-family:'Inter', sans-serif;
+    border-top:1px solid #2a2f3a;
+}
+
+.decorator{
+    font-family:'JetBrains Mono', monospace;
+    font-size:13px;
+    color:#1e88e5;
+    margin-bottom:14px;
+}
+.decorator .key{ color:#9aa3b2; }
+.decorator .val{ color:#dd0031; }
+
+.experience-section h5{
+    font-family:'JetBrains Mono', monospace;
+    color:#1e88e5;
+    font-size:15px;
+    font-weight:400;
+}
+
+.experience-section h2{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:36px;
+    font-weight:700;
+    margin-bottom:44px;
+}
+
+.experience-card{
+    background:#171a21;
+    border:1px solid #2a2f3a;
+    padding:34px;
+    border-radius:10px;
+    transition:.25s;
+}
+
+.experience-card:hover{
+    border-color:#1e88e5;
+}
+
+.company-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:baseline;
+    flex-wrap:wrap;
+    margin-bottom:4px;
+}
+
+.company-header h3{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:20px;
+    font-weight:600;
+    color:#e7e9ee;
+    margin:0;
+}
+
+.company-header span{
+    font-family:'JetBrains Mono', monospace;
+    font-size:13px;
+    color:#1e88e5;
+}
+
+.experience-card h4{
+    color:#9aa3b2;
+    font-size:14px;
+    font-weight:500;
+    margin-bottom:20px;
+}
+
+.experience-card p{
+    color:#9aa3b2;
+    font-size:15px;
+    line-height:1.7;
+    max-width:70ch;
+}
+
+.experience-card ul{
+    margin-top:20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:8px 24px;
+    padding-left:0;
+    list-style:none;
+}
+
+.experience-card li{
+    position:relative;
+    padding-left:18px;
+    color:#9aa3b2;
+    font-size:14px;
+}
+
+.experience-card li::before{
+    content:"›";
+    position:absolute;
+    left:0;
+    color:#dd0031;
+}
+
+@media(max-width:768px){
+    .experience-card ul{
+        grid-template-columns:1fr;
+    }
+}

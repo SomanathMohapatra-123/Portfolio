@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+.education-section{
+    background:#0f1115;
+    color:#e7e9ee;
+    padding:100px 0;
+    font-family:'Inter', sans-serif;
+    border-top:1px solid #2a2f3a;
+}
+
+.decorator{
+    font-family:'JetBrains Mono', monospace;
+    font-size:13px;
+    color:#1e88e5;
+    margin-bottom:14px;
+}
+.decorator .key{ color:#9aa3b2; }
+.decorator .val{ color:#dd0031; }
+
+.section-title h5{
+    font-family:'JetBrains Mono', monospace;
+    color:#1e88e5;
+    font-size:15px;
+    font-weight:400;
+}
+
+.section-title h2{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:36px;
+    font-weight:700;
+}
+
+.edu-card{
+    background:#171a21;
+    border:1px solid #2a2f3a;
+    padding:32px;
+    border-radius:10px;
+    height:100%;
+    transition:.25s;
+}
+
+.edu-card:hover{
+    border-color:#1e88e5;
+}
+
+.edu-card h3{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:18px;
+    font-weight:600;
+    color:#dd0031;
+    margin-bottom:24px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.edu-card h4{
+    font-family:'Space Grotesk', sans-serif;
+    color:#e7e9ee;
+    font-size:16px;
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.edu-card p{
+    color:#9aa3b2;
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.edu-card span{
+    font-family:'JetBrains Mono', monospace;
+    color:#1e88e5;
+    font-size:13px;
+    font-weight:500;
+}
+
+hr{
+    border-color:#2a2f3a;
+    margin:20px 0;
+    opacity:1;
+}

@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap');
+
+.projects-section{
+    background:#0f1115;
+    color:#e7e9ee;
+    padding:100px 0;
+    font-family:'Inter', sans-serif;
+    border-top:1px solid #2a2f3a;
+}
+
+.decorator{
+    font-family:'JetBrains Mono', monospace;
+    font-size:13px;
+    color:#1e88e5;
+    margin-bottom:14px;
+}
+.decorator .key{ color:#9aa3b2; }
+.decorator .val{ color:#dd0031; }
+
+.section-title h5{
+    font-family:'JetBrains Mono', monospace;
+    color:#1e88e5;
+    font-size:15px;
+    font-weight:400;
+}
+
+.section-title h2{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:36px;
+    font-weight:700;
+}
+
+.section-title p{
+    color:#9aa3b2;
+    margin-top:12px;
+}
+
+.project-card{
+    background:#171a21;
+    border:1px solid #2a2f3a;
+    border-radius:10px;
+    overflow:hidden;
+    transition:.25s;
+    height:100%;
+}
+
+.project-card:hover{
+    transform:translateY(-6px);
+    border-color:#1e88e5;
+}
+
+.project-image{
+    width:100%;
+    height:210px;
+    object-fit:cover;
+    border-bottom:1px solid #2a2f3a;
+}
+
+.project-content{
+    padding:24px;
+}
+
+.project-content h3{
+    font-family:'Space Grotesk', sans-serif;
+    font-size:18px;
+    font-weight:600;
+    color:#e7e9ee;
+    margin-bottom:12px;
+}
+
+.project-content p{
+    color:#9aa3b2;
+    font-size:14px;
+    line-height:1.6;
+    min-height:85px;
+}
+
+.technology{
+    margin:16px 0;
+}
+
+.technology span{
+    display:inline-block;
+    background:transparent;
+    border:1px solid #2a2f3a;
+    color:#1e88e5;
+    padding:5px 10px;
+    margin:3px;
+    border-radius:4px;
+    font-family:'JetBrains Mono', monospace;
+    font-size:11px;
+}
+
+.project-buttons{
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+}
+
+.project-buttons .btn{
+    width:96%;
+    font-family:'JetBrains Mono', monospace;
+    font-size:12px;
+    border-radius:6px;
+    padding:9px 0;
+}
+
+.btn-outline-info{
+    color:#9aa3b2;
+    border-color:#2a2f3a;
+}
+
+.btn-outline-info:hover{
+    color:#e7e9ee;
+    border-color:#9aa3b2;
+    background:transparent;
+}
+
+.btn-primary{
+    background:#dd0031;
+    border-color:#dd0031;
+}
+
+.btn-primary:hover{
+    background:transparent;
+    color:#dd0031;
+}
